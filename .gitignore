@@ -5,3 +5,4 @@ hate_*.csv
 *.safetensors
 .ipynb_checkpoints/
 __pycache__/
+mbert_out/
