@@ -1,0 +1,56 @@
+{
+  "test": {
+    "non-hate": {
+      "precision": 0.5766683647478349,
+      "recall": 1.0,
+      "f1-score": 0.7315024232633279,
+      "support": 1132.0
+    },
+    "hate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 831.0
+    },
+    "accuracy": 0.5766683647478349,
+    "macro avg": {
+      "precision": 0.28833418237391745,
+      "recall": 0.5,
+      "f1-score": 0.36575121163166396,
+      "support": 1963.0
+    },
+    "weighted avg": {
+      "precision": 0.33254640290094195,
+      "recall": 0.5766683647478349,
+      "f1-score": 0.42183430623234197,
+      "support": 1963.0
+    }
+  },
+  "code_switched": {
+    "non-hate": {
+      "precision": 0.58,
+      "recall": 1.0,
+      "f1-score": 0.7341772151898734,
+      "support": 58.0
+    },
+    "hate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 42.0
+    },
+    "accuracy": 0.58,
+    "macro avg": {
+      "precision": 0.29,
+      "recall": 0.5,
+      "f1-score": 0.3670886075949367,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.33640000000000003,
+      "recall": 0.58,
+      "f1-score": 0.4258227848101266,
+      "support": 100.0
+    }
+  }
+}
