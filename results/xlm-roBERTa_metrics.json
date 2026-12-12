@@ -13,7 +13,7 @@
     "F1": 0.6341463414634146,
     "n": 100
   },
-  "Confusion_matrix": [
+  "confusion_matrix": [
     [
       1013,
       119
